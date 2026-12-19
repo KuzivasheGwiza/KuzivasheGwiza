@@ -1,34 +1,29 @@
-# Hi, I'm Kuzivashe Gwiza 👋
+# Kuzivashe Gwiza
 
-**Full-Stack Developer | C# / ASP.NET Core | Angular | React | SQL Server | Technical Systems Analysis**
+**Software engineer · C# / .NET · SQL Server · Angular**  
+Pretoria, South Africa · [LinkedIn](https://www.linkedin.com/in/kuzivashe-gwiza-8b1b99242/) · [Email](mailto:kuzivashegwiza@gmail.com)
 
-I build software around operational needs: translating use cases and business rules into interfaces, APIs, relational data models and maintainable workflows. My work spans a university public-sector capstone and client-facing digital solutions.
+I build software for people who manage shipments, appointments and case records. Through **Zuri Digital**, I also develop websites and applications for small businesses and startups.
 
-## Featured projects
+I’m looking for graduate and junior roles in **backend development and data engineering**. I’m currently learning AWS and exploring how to run data pipelines in the cloud.
 
-### [SAPS Digital Docket Management System](https://github.com/KuzivasheGwiza/saps-digital-docket-management-system)
-An **academic prototype** developed through a University of Pretoria team capstone with Boxfusion collaboration. I was the **primary developer for three subsystems**: **Administration, User and Docket Management**. My work focused on account lifecycle controls, authentication/user workflows, docket registration and allocation, business rules and manual API validation using Swagger UI.
+## Selected projects
 
-**Stack:** C#, ASP.NET Core Web API, Angular, TypeScript, Entity Framework Core, SQL Server, REST APIs.
+| Project | What to explore |
+| --- | --- |
+| [**CorridorSync**](https://github.com/KuzivasheGwiza/CorridorSync) | A customs simulator for Southern African trade routes. See how the .NET API reserves duty payments and queues a declaration in [one SQL Server transaction](https://github.com/KuzivasheGwiza/CorridorSync/blob/main/src/CorridorSync.Api/Controllers/ShipmentsController.cs). |
+| [**SADC FX Monitor**](https://github.com/KuzivasheGwiza/SadcFxMacroMonitor) | A data warehouse and dashboard for five rand currency pairs. Follow the [ETL pipeline](https://github.com/KuzivasheGwiza/SadcFxMacroMonitor/blob/main/src/SadcFx.EtlWorker/Workers/WarehouseLoader.cs) from rate validation to SQL Server, then explore the [Power BI measures](https://github.com/KuzivasheGwiza/SadcFxMacroMonitor/blob/main/powerbi/03_PowerBI_DaxMeasures.dax). |
+| [**SAPS Digital Docket Management**](https://github.com/KuzivasheGwiza/saps-digital-docket-management-system) | University of Pretoria team capstone with Boxfusion. I was the primary developer for [administration, user accounts and docket management](https://github.com/KuzivasheGwiza/saps-digital-docket-management-system/blob/main/docs/FEATURE_SCOPE.md) in this academic prototype. |
+| [**Dental Practice Management**](https://github.com/KuzivasheGwiza/dental-practice-management) | I’m developing a booking system for a dental practice in Zimbabwe. The [React demo](https://github.com/KuzivasheGwiza/dental-practice-management#run-the-demo) uses fictional records. The Angular application connects to an ASP.NET Core API and SQL Server. |
 
-### [Dental Practice Management](https://github.com/KuzivasheGwiza/dental-practice-management)
-A **client project in development** for a dental surgeon in Zimbabwe. The product aims to make it easier for patients to discover services, request or book consultations online, manage revisit information, and pay electronically while giving practice staff role-based management interfaces.
+## Client work
 
-**Stack:** C#, ASP.NET Core, Angular, React demonstration, TypeScript, SQL Server, API integrations.
+For [Coolway Logistics](https://coolwaylogistics.co.za/), I helped move quotation requests online and worked with the business to define how receptionists, drivers and managers coordinate orders. The company now uses the fleet management system in its daily operations.
 
-## Tools and approach
+## Education and achievements
 
-- **Languages:** C#, TypeScript, JavaScript, SQL
-- **Web development:** ASP.NET Core Web API, Angular, React, HTML/CSS
-- **Data:** SQL Server, Entity Framework Core, relational design
-- **Engineering:** REST API design, Git/GitHub, manual API testing with Swagger UI
-- **Systems analysis:** functional requirements, use cases, data-flow diagrams, ERDs, business rules and process modelling
+**University of Pretoria** · Bachelor of Information Technology in Information Systems and Information Science
 
-## What I'm looking for
-
-Junior .NET Developer • Graduate Software Engineer • Junior Full-Stack Developer • Junior Systems Analyst • Technical Business Analyst
-
-**Contact:** [kuzivashegwiza@gmail.com](mailto:kuzivashegwiza@gmail.com)  
-**Location:** Pretoria, South Africa
-
-> Project documentation and demonstrations use fictional or sanitised data. The SAPS project is not a deployed SAPS service; the dental platform is still under development.
+- Nominated for **Best Community Impact System** at Project Day.
+- Earned the **INF 315 Project Management** badge.
+- Participated in the **NASA International Space Apps Challenge** and the **UN Coding4Integrity Hackathon**.
