@@ -1,11 +1,9 @@
 # Kuzivashe Gwiza
 
-**Software engineer · C# / .NET · SQL Server · Angular**  
+**Junior Software Engineer at Amplify Arc**  
 Pretoria, South Africa · [LinkedIn](https://www.linkedin.com/in/kuzivashe-gwiza-8b1b99242/) · [Email](mailto:kuzivashegwiza@gmail.com)
 
-I build software for people who manage shipments, appointments and case records. Through **Zuri Digital**, I also develop websites and applications for small businesses and startups.
-
-I’m looking for graduate and junior roles in **backend development and data engineering**. I’m currently learning AWS and exploring how to run data pipelines in the cloud.
+I build APIs, web applications and data pipelines with C#, .NET, Angular and SQL Server. My projects explore how to track cross-border shipments, analyse exchange rates and manage appointments.
 
 ## Selected projects
 
@@ -16,14 +14,8 @@ I’m looking for graduate and junior roles in **backend development and data en
 | [**SAPS Digital Docket Management**](https://github.com/KuzivasheGwiza/saps-digital-docket-management-system) | University of Pretoria team capstone with Boxfusion. I was the primary developer for [administration, user accounts and docket management](https://github.com/KuzivasheGwiza/saps-digital-docket-management-system/blob/main/docs/FEATURE_SCOPE.md) in this academic prototype. |
 | [**Dental Practice Management**](https://github.com/KuzivasheGwiza/dental-practice-management) | I’m developing a booking system for a dental practice in Zimbabwe. The [React demo](https://github.com/KuzivasheGwiza/dental-practice-management#run-the-demo) uses fictional records. The Angular application connects to an ASP.NET Core API and SQL Server. |
 
-## Client work
-
-For [Coolway Logistics](https://coolwaylogistics.co.za/), I helped move quotation requests online and worked with the business to define how receptionists, drivers and managers coordinate orders. The company now uses the fleet management system in its daily operations.
-
 ## Education and achievements
 
-**University of Pretoria** · Bachelor of Information Technology in Information Systems and Information Science
-
-- Nominated for **Best Community Impact System** at Project Day.
-- Earned the **INF 315 Project Management** badge.
-- Participated in the **NASA International Space Apps Challenge** and the **UN Coding4Integrity Hackathon**.
+- **University of Pretoria** · Bachelor of Information Technology in Information Systems and Information Science
+- **Cisco Networking Academy** · Introduction to Cybersecurity
+- **AWS** · Preparing for the AWS Certified Cloud Practitioner exam (CLF-C02)
